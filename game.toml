@@ -1,0 +1,7 @@
+slug = "sunshineheavyindustries"
+steam_appid = 1542810
+adapter = "sunshineheavyindustries"   # adapters/sunshineheavyindustries.py 는 아직 없음. tools/ 의 게임 전용 스크립트로 적용한다
+track = "c"
+pipeline_repo = "/mnt/h/02_Workspace/40_WSL/kjk-l10n-ko/tools-l10n-ko"
+pipeline_ref = "7d4660974a0643f5d786334376ea9b15a043fded"
+font = "galmuri"

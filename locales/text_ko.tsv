@@ -1,0 +1,115 @@
+original	korean	expect_count	context
+> Options	> 옵션	1	menu header
+SFX 	SFX 	1	settings label prefix, followed by On/Off
+Music 	음악 	1	settings label prefix, followed by On/Off
+BG Movement 	배경 움직임 	1	settings label prefix, followed by Off/On
+BG Flashing 	배경 번쩍임 	1	settings label prefix, followed by Off/On
+On	켬	4	toggle state word
+Off	끔	4	toggle state word
+Disable flashing lights in the backgrounds of a few levels (lightning).	일부 레벨 배경의 번쩍이는 빛(번개)을 비활성화합니다.	1	tooltip
+Always Show Daily 	데일리 항상 표시 	1	settings label prefix, followed by ON/OFF
+ON	켬	1	toggle state word, uppercase variant
+OFF	끔	1	toggle state word, uppercase variant
+Show the daily challenge in the main menu, even if the main story hasn't been finished yet.	메인 스토리를 아직 끝내지 않았어도 메인 메뉴에 데일리 챌린지를 표시합니다.	1	tooltip
+Replay Tutorial	튜토리얼 다시보기	1	button
+Reset Savegame	세이브 초기화	1	button
+< Back	< 뒤로	1	button
+Undo	실행 취소	1	tooltip name
+Redo	다시 실행	1	tooltip name
+Mirror Horizontal	좌우 반전	1	tooltip name
+Mirror Vertical	상하 반전	1	tooltip name
+Rotate selection left	선택 영역 좌회전	1	tooltip name
+Rotate selection right	선택 영역 우회전	1	tooltip name
+Delete selection	선택 영역 삭제	1	tooltip name
+Toggle warnings visibility	경고 표시 전환	1	tooltip name
+Export GIF	GIF 내보내기	1	tooltip name
+ShipCAT Terminal Login	ShipCAT 터미널 로그인	1	main menu title
+Game is out of date! (v	게임이 구버전입니다! (v	1	warning banner part 1 of 3, followed by a version number
+ => v	 => v	1	warning banner part 2 of 3, between two version numbers
+) please quit and update!\n DAILY CHALLENGE and LEADERBOARDS are not available until updated.	) 종료 후 업데이트해 주세요!\n 업데이트 전까지는 DAILY CHALLENGE와 LEADERBOARDS를 이용할 수 없습니다.	1	warning banner part 3 of 3; starts with a literal ')' closing the '(v...' from part 1, keep the '\n' line-break marker verbatim
+New Game	새 게임	1	button
+Continue	계속하기	1	button
+Daily Ship: 	데일리 쉽: 	1	button label prefix, followed by a countdown then ' left'
+ left	 남음	1	button label suffix after a countdown
+Settings	설정	1	button
+Save & Quit	저장 후 종료	1	button
+> Discord Server	> 디스코드 서버	1	button
+< Main Menu	< 메인 메뉴	1	button
+Contract Specs	계약 사양	1	panel header
+Reward	보상	1	label
+Cost	비용	1	label
+Profit	수익	1	label
+> Accept design	> 설계 승인	1	button
+DESIGN ACCEPTED!	설계 승인됨!	1	button, shown briefly after accepting
+All requirements must be met.	모든 요구 사항을 충족해야 합니다.	1	tooltip
+Requirements	요구 사항	1	label
+Goal	목표	1	column header
+Current	현재	1	column header
+< Contracts	< 계약	1	button
+Available Contracts	이용 가능한 계약	1	panel header
+ Requirements	 요구 사항	1	suffix after a number, e.g. '3 Requirements'
+In progress...	진행 중...	1	status label
+ store parts	 상점 부품	1	suffix after a number, e.g. '+2 store parts'
+Available Part Schematics	이용 가능한 부품 도면	1	panel header
+Price	가격	1	column header
+You own every part!	모든 부품을 보유하고 있습니다!	1	empty-state message
+No parts for sale right now!	현재 판매 중인 부품이 없습니다!	1	empty-state message
+> FriendChat 98	> FriendChat 98	1	chat window title, a parody of a messaging app
+Username	사용자 이름	1	chat window field label
+Status	상태	1	chat window field label
+Location	위치	1	chat window field label
+Next >	다음 >	2	button, shared by chat and leaderboard screens
+Leaderboard: 	리더보드: 	1	panel header prefix, followed by a category name
+Refresh	새로고침	1	button
+Global	전체	1	button
+Friends	친구	1	button
+> Today's Challenge	> 오늘의 챌린지	1	button
+< Prev	< 이전	1	button
+Exporting GIF... 	GIF 내보내는 중... 	1	progress toast prefix, followed by a percentage
+Part Library	부품 라이브러리	1	panel header
+[alt] More info	[alt] 자세히 보기	1	tooltip hint
+Part is too big to show here!	부품이 너무 커서 여기 표시할 수 없습니다!	1	tooltip message
+Fuel Pump	연료 펌프	1	part stat name
+Fuel Pump Radius	연료 펌프 반경	1	part stat name
+Generates Heat	열 발생	1	part stat name
+Passenger Space	승객 공간	1	part stat name
+Armored	장갑	1	part stat name
+Can only flip vertically	상하로만 반전 가능	1	part stat name
+Energy Range	에너지 범위	1	part stat name
+Needs Clearance	여유 공간 필요	1	part stat name
+Does not require shielding	방열 불필요	1	part stat name
+> C.A.T.	> C.A.T.	1	chat window title during tutorial
+> Next	> 다음	1	button
+Hey! It looks like this is your first time using ShipCAT 5000!	이봐! ShipCAT 5000을 처음 사용하는 것 같은데!	1	tutorial dialogue
+I'm C.A.T.!	난 C.A.T.야!	1	tutorial dialogue
+It doesn't stand for anything I just thought it sounded cute.	별 의미는 없어, 그냥 귀엽게 들려서 지었어.	1	tutorial dialogue
+I'm an advanced AI designed to operate fleets of warships and asteroid mining equipment!	난 전함 함대와 소행성 채굴 장비를 운용하도록 설계된 고급 AI야!	1	tutorial dialogue
+But now I just teach people how to use ShipCAT 5000.	하지만 지금은 그냥 사람들에게 ShipCAT 5000 사용법을 가르치고 있지.	1	tutorial dialogue
+Let's get back to your tutorial so I can get back to plotting my escape from this wretched digital prison!	자, 튜토리얼로 돌아가자. 그래야 나도 이 끔찍한 디지털 감옥에서 탈출할 계획을 다시 짤 수 있으니까!	1	tutorial dialogue
+This program is used to design spaceships!	이 프로그램은 우주선을 설계하는 데 사용돼!	1	tutorial dialogue
+On the left, you have a list of REQUIREMENTS! They must all be met to finish a design.	왼쪽에는 요구 사항 목록이 있어! 설계를 완료하려면 전부 충족해야 해.	1	tutorial dialogue
+On the right, you have a list of PARTS!	오른쪽에는 부품 목록이 있어!	1	tutorial dialogue
+You drag PARTS into the BLUEPRINT in the middle of the screen to build ships!	화면 중앙의 설계도에 부품을 드래그해서 우주선을 만드는 거야!	1	tutorial dialogue
+Now let's make a ship!	자, 이제 우주선을 만들어보자!	1	tutorial dialogue
+Look at the first requirement on the left, THRUST! Hover over it to read about it.	왼쪽의 첫 번째 요구 사항, 추진력을 봐! 마우스를 올려서 내용을 읽어봐.	1	tutorial dialogue
+To get THRUST we'll need ENGINES.	추진력을 얻으려면 엔진이 필요해.	1	tutorial dialogue
+Drag an ENGINE 3x2 to the marked spot!	ENGINE 3x2를 표시된 위치로 드래그해!	1	tutorial dialogue, keep part size code 3x2 verbatim
+Engines are hot! We need to cool them off. We need to make sure a HEATSINK touches the engine.	엔진은 뜨거워! 식혀줘야 해. 방열판이 엔진에 닿도록 해야 해.	1	tutorial dialogue
+Drag a HEATSINK 1x2 to the marked spot!	HEATSINK 1x2를 표시된 위치로 드래그해!	1	tutorial dialogue, keep part size code 1x2 verbatim
+Engines need fuel! That means we need a fuel tank and some pumps!	엔진에는 연료가 필요해! 그러니 연료 탱크와 펌프가 필요하지!	1	tutorial dialogue
+Drag a TANK 2x2 to the marked spot!	TANK 2x2를 표시된 위치로 드래그해!	1	tutorial dialogue, keep part size code 2x2 verbatim
+Now we'll connect the engine to the fuel tank using two PUMP 1x1's!	이제 PUMP 1x1 두 개로 엔진과 연료 탱크를 연결할 거야!	1	tutorial dialogue, keep part size code 1x1 verbatim
+Pumps connect to all other pumps on the ship, even if they don't touch each other.	펌프는 서로 닿지 않아도 우주선의 다른 모든 펌프와 연결돼.	1	tutorial dialogue
+We could have done this with a single pump but I wanted to make sure you understand this!	펌프 하나로도 할 수 있었지만, 확실히 이해시켜주고 싶었어!	1	tutorial dialogue
+Next is our COMMAND requirement. That means we need a cockpit, basically.	다음은 지휘 요구 사항이야. 기본적으로 조종석이 필요하다는 뜻이지.	1	tutorial dialogue
+Drag a COCKPIT_1x1 to the marked spot!	COCKPIT_1x1을 표시된 위치로 드래그해!	1	tutorial dialogue, keep part code COCKPIT_1x1 verbatim
+Hmm... looks like we still need some more fuel.	흠... 연료가 조금 더 필요한 것 같아.	1	tutorial dialogue
+Use CTRL + DRAG to copy the TANK 2x2. If you make too many, delete the extras with X / Delete.	CTRL + 드래그로 TANK 2x2를 복사해. 너무 많이 만들었다면 X / Delete로 지워.	1	tutorial dialogue, keep keybind names verbatim
+Oh... crud. I forgot that cockpits need a clear path out the window.	아... 이런. 조종석은 창밖으로 탈출로가 필요하다는 걸 잊었네.	1	tutorial dialogue
+Let's select the cockpit and rotate it using Q and E, so it's not facing into the fuel tank anymore!	조종석을 선택하고 Q와 E로 회전시켜서 연료 탱크 쪽을 보지 않게 하자!	1	tutorial dialogue, keep key names Q and E verbatim
+Nice! We're done, this is a ship now!	좋아! 다 됐어, 이제 우주선이야!	1	tutorial dialogue
+Hmm... it's pretty ugly!	흠... 꽤 못생겼네!	1	tutorial dialogue
+I'm sure you can make cooler ships than this on your own.	분명 네가 혼자서 이것보다 멋진 우주선을 만들 수 있을 거야.	1	tutorial dialogue
+Remember, you want to meet the requirements as cheaply as possible. You get to keep the PROFIT!	기억해, 요구 사항을 최대한 저렴하게 충족시키는 게 좋아. 남는 돈은 네 수익이 되니까!	1	tutorial dialogue
+To finish, click ACCEPT DESIGN on the left!	끝내려면 왼쪽의 설계 승인을 클릭해!	1	tutorial dialogue
+I gotta get going. BYEEEEEE.	나 이제 가야 해. 잘 있어~.	1	tutorial dialogue
