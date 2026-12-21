@@ -1,4 +1,4 @@
-# Sunshine Heavy Industries 한글 패치 (2026-10-05)
+# Sunshine Heavy Industries 한글 패치 (2026-12-21)
 
 * 검수: 김작가
 * 작업/번역: Claude Sonnet 5.5/Deepseek v4 flash

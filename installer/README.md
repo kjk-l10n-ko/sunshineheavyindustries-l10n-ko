@@ -1,4 +1,4 @@
-# Sunshine Heavy Industries 한글 패치 (v0.1.0) (2026-10-05)
+# Sunshine Heavy Industries 한글 패치 (v0.1.0) (2026-12-21)
 
 게임 **Sunshine Heavy Industries**(Steam, v0.1.0)의 비공식 한글 패치입니다.
 

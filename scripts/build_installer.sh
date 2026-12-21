@@ -1,19 +1,16 @@
 #!/usr/bin/env bash
-# 설치기 payload 생성 + Nuitka exe 빌드 (Windows 쪽 py 사용). 게임 repo 의 scripts/ 로 복사해 {…} 를 채운다.
-# 먼저 게임 전용 빌드로 패치된 파일(PATCHED)을 만들어 둔다.
-#
-# 주의: Sunshine Heavy Industries 는 asar 파생 파일을 배포할 수 없어 files[] 가 모두 mode=hook 이다.
-# 설치기 옆에 hooks.py(원본 asar 추출 -> apply_patch -> repack)를 추가하고 build.ps1 이 함께
-# 포함하도록 해야 완전한 설치기가 만들어진다. 아직 구현되지 않았다 -- docs/MIGRATION.md 참고.
-# usage: PATCHED=<패치된 파일 폴더> PRISTINE=<원본 폴더> scripts/build_installer.sh
+# 설치기 payload 생성 + Nuitka exe 빌드 (Windows 쪽 py 사용).
+# 변경되는 파일은 resources/app.asar 하나뿐이라 원본 asar 대비 zstd 델타만 담는다. (app.asar.unpacked 는 그대로)
+# usage: PRISTINE=<원본 게임 폴더(resources/app.asar 가 Steam 원본)> scripts/build_installer.sh
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 TOOLS="$ROOT/../../tools-l10n-ko/tools/build/installer"
-PATCHED="${PATCHED:-$ROOT/out}"
-PRISTINE="${PRISTINE:-$ROOT/backup}"
+PRISTINE="${PRISTINE:-$ROOT/source/game}"
 NAME="$(python3 "$TOOLS/exe_name.py" "$ROOT/installer/config.template.json" "$ROOT")"  # {게임명}_{버전}_{yymmdd}_{커밋}
+PATCHED="$ROOT/build/patched"
 STAGE="$ROOT/build/payload"
-rm -rf "$ROOT/build"; mkdir -p "$STAGE"
+rm -rf "$ROOT/build/patched" "$STAGE"; mkdir -p "$PATCHED/resources" "$STAGE"
+python3 "$ROOT/tools/build_asar.py" "$PRISTINE/resources/app.asar" "$PATCHED/resources/app.asar"
 python3 "$TOOLS/make_payload.py" --template "$ROOT/installer/config.template.json" \
   --out "$STAGE" --patched-dir "$PATCHED" --pristine-dir "$PRISTINE"
 mkdir -p "$ROOT/dist"

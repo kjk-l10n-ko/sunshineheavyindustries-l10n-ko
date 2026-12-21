@@ -1,8 +1,0 @@
-{
-  "name": "shi-korean-patch-tools",
-  "private": true,
-  "description": "Repack tooling for the Sunshine Heavy Industries Korean patch",
-  "dependencies": {
-    "@electron/asar": "3.2.10"
-  }
-}

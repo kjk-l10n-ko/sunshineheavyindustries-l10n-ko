@@ -4,7 +4,7 @@
 This game ships no locale files -- all UI text is TypeScript string literals
 compiled into resources/app.asar -> build/static/js/main.*.chunk.js (see
 README.md). So "installing" the Korean patch means rewriting those literals in
-the compiled bundle and repacking the asar.
+the compiled bundle and rewriting that entry in the asar (build_asar.py).
 
 Matching rule: every TSV `original` is matched as a *quoted JS string literal*
 (`"<text>"`), never as a bare substring. Every source string used by the game
@@ -21,7 +21,6 @@ is shared in contexts that must not all be translated. Rows with an empty
 
 Usage:
     python3 apply_patch.py <path/to/main.*.chunk.js> [--out <output.js>]
-    # then repack:  npx @electron/asar pack <extracted-dir> app.asar
 
 Exits non-zero on any mismatch and writes nothing in that case.
 """
